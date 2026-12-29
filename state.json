@@ -5,7 +5,7 @@
       "url": "https://www.pokemoncenter.com/product/100-10019",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:33:20.222387+00:00",
+      "last_checked": "2026-12-29T19:03:12.968759+00:00",
       "retailer": "pokemon_center"
     },
     "https://www.pokemoncenter.com/product/699-42312": {
@@ -13,7 +13,7 @@
       "url": "https://www.pokemoncenter.com/product/699-42312",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-28T20:58:16.947462+00:00",
+      "last_checked": "2026-12-29T19:03:13.174166+00:00",
       "retailer": "pokemon_center"
     },
     "https://www.pokemoncenter.com/product/699-85322": {
@@ -21,7 +21,7 @@
       "url": "https://www.pokemoncenter.com/product/699-85322",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-28T20:58:17.855997+00:00",
+      "last_checked": "2026-12-29T19:03:14.488128+00:00",
       "retailer": "pokemon_center"
     },
     "https://www.pokemoncenter.com/product/290-85619": {
@@ -61,7 +61,7 @@
       "url": "https://www.target.com/p/pok-233-mon-trading-card-game-scarlet-38-violet-8212-paldean-fates-elite-trainer-box/-/A-89432659",
       "last_status": "out_of_stock",
       "last_notified": "2026-05-24T08:52:44.738447+00:00",
-      "last_checked": "2026-12-28T20:57:58.149229+00:00",
+      "last_checked": "2026-12-29T19:02:51.548388+00:00",
       "retailer": "target"
     },
     "https://www.target.com/p/pok-233-mon-trading-card-game-scarlet-38-violet-8212-paldean-fates-booster-bundle/-/A-89432660": {
@@ -69,7 +69,7 @@
       "url": "https://www.target.com/p/pok-233-mon-trading-card-game-scarlet-38-violet-8212-paldean-fates-booster-bundle/-/A-89432660",
       "last_status": "out_of_stock",
       "last_notified": "2026-05-24T08:52:45.643339+00:00",
-      "last_checked": "2026-12-28T02:40:02.986264+00:00",
+      "last_checked": "2026-12-29T19:02:52.060238+00:00",
       "retailer": "target"
     },
     "https://www.target.com/p/bandai-one-piece-tcg-adventure-on-kami-s-island-booster-box-op-15-eb-04-24-packs/-/A-1010548868": {
@@ -2517,14 +2517,8 @@
       "url": "https://www.target.com/p/bandai-one-piece-tcg-premium-booster-booster-box-the-best-prb-01/-/A-1001561462",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T03:32:19.045438+00:00",
+      "last_checked": "2026-12-29T19:02:52.771482+00:00",
       "history": [
-        {
-          "at": "2026-11-07T14:56:54.344135+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "OOS signal found"
-        },
         {
           "at": "2026-11-08T01:54:40.709825+00:00",
           "status": "out_of_stock",
@@ -3118,6 +3112,12 @@
           "status": "out_of_stock",
           "price": null,
           "reason": "OOS signal found"
+        },
+        {
+          "at": "2026-12-29T19:02:52.771514+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "OOS signal found"
         }
       ],
       "retailer": "target"
@@ -3127,14 +3127,8 @@
       "url": "https://www.walmart.com/ip/Pokemon-Scarlet-Violet-Prismatic-Evolutions-Elite-Trainer-Box/13816151308",
       "last_status": "out_of_stock",
       "last_notified": "2026-09-06T05:53:35.278111+00:00",
-      "last_checked": "2026-12-29T03:32:39.200205+00:00",
+      "last_checked": "2026-12-29T19:02:50.637178+00:00",
       "history": [
-        {
-          "at": "2026-11-22T17:50:51.098055+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "No clear signal \u2014 defaulting to OOS"
-        },
         {
           "at": "2026-11-23T03:18:49.357756+00:00",
           "status": "out_of_stock",
@@ -3728,6 +3722,12 @@
           "status": "out_of_stock",
           "price": null,
           "reason": "No clear signal \u2014 defaulting to OOS"
+        },
+        {
+          "at": "2026-12-29T19:02:50.637194+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "No clear signal \u2014 defaulting to OOS"
         }
       ],
       "retailer": "walmart"
@@ -3737,14 +3737,8 @@
       "url": "https://www.walmart.com/ip/Pokemon-TCG-Scarlet-Violet-Surging-Sparks-Booster-Bundle/15341224796",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:32:58.704373+00:00",
+      "last_checked": "2026-12-29T19:02:51.988945+00:00",
       "history": [
-        {
-          "at": "2026-11-23T13:15:43.592408+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "No clear signal \u2014 defaulting to OOS"
-        },
         {
           "at": "2026-11-24T00:59:37.573254+00:00",
           "status": "out_of_stock",
@@ -4338,6 +4332,12 @@
           "status": "out_of_stock",
           "price": null,
           "reason": "No clear signal \u2014 defaulting to OOS"
+        },
+        {
+          "at": "2026-12-29T19:02:51.988954+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "No clear signal \u2014 defaulting to OOS"
         }
       ],
       "retailer": "walmart"
@@ -4347,14 +4347,8 @@
       "url": "https://www.walmart.com/ip/POKEMON-SV4-5-PALDEAN-FATES-ETB/5226743070",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:32:57.035716+00:00",
+      "last_checked": "2026-12-29T19:02:54.571397+00:00",
       "history": [
-        {
-          "at": "2026-11-22T10:12:08.164141+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "No clear signal \u2014 defaulting to OOS"
-        },
         {
           "at": "2026-11-22T17:50:49.654544+00:00",
           "status": "out_of_stock",
@@ -4948,6 +4942,12 @@
           "status": "out_of_stock",
           "price": null,
           "reason": "No clear signal \u2014 defaulting to OOS"
+        },
+        {
+          "at": "2026-12-29T19:02:54.571413+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "No clear signal \u2014 defaulting to OOS"
         }
       ],
       "retailer": "walmart"
@@ -4957,14 +4957,8 @@
       "url": "https://www.walmart.com/ip/Bandai-One-Piece-Card-Game-Premium-Booster-Box-PRB-01-THE-BEST/8166567581",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:32:57.833231+00:00",
+      "last_checked": "2026-12-29T19:02:53.727606+00:00",
       "history": [
-        {
-          "at": "2026-11-22T22:51:36.342266+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "No clear signal \u2014 defaulting to OOS"
-        },
         {
           "at": "2026-11-23T03:18:48.922025+00:00",
           "status": "out_of_stock",
@@ -5558,6 +5552,12 @@
           "status": "out_of_stock",
           "price": null,
           "reason": "No clear signal \u2014 defaulting to OOS"
+        },
+        {
+          "at": "2026-12-29T19:02:53.727619+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "No clear signal \u2014 defaulting to OOS"
         }
       ],
       "retailer": "walmart"
@@ -5567,14 +5567,8 @@
       "url": "https://www.costco.com/p/-/pokmon-tcg-charizard-ex-super-premium-collection/4000313298",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:33:17.038891+00:00",
+      "last_checked": "2026-12-29T19:02:53.302999+00:00",
       "history": [
-        {
-          "at": "2026-11-24T20:54:14.391772+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "JSON-LD: out of stock"
-        },
         {
           "at": "2026-11-25T03:55:09.000814+00:00",
           "status": "out_of_stock",
@@ -6168,6 +6162,12 @@
           "status": "out_of_stock",
           "price": null,
           "reason": "JSON-LD: out of stock"
+        },
+        {
+          "at": "2026-12-29T19:02:53.303022+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "JSON-LD: out of stock"
         }
       ],
       "retailer": "costco"
@@ -6177,14 +6177,8 @@
       "url": "https://www.costco.com/pok%C3%A9mon-evolving-skies-elite-trainer-box-%2B-vaporeon-window-tin.product.100983804.html",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T03:32:23.130275+00:00",
+      "last_checked": "2026-12-29T19:02:55.651599+00:00",
       "history": [
-        {
-          "at": "2026-11-24T20:54:19.070279+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "No clear signal \u2014 defaulting to OOS"
-        },
         {
           "at": "2026-11-25T03:55:09.198994+00:00",
           "status": "out_of_stock",
@@ -6778,6 +6772,12 @@
           "status": "out_of_stock",
           "price": null,
           "reason": "JSON-LD: out of stock"
+        },
+        {
+          "at": "2026-12-29T19:02:55.651621+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "JSON-LD: out of stock"
         }
       ],
       "retailer": "costco"
@@ -6787,14 +6787,8 @@
       "url": "https://www.samsclub.com/ip/pokemon-surprise-box-booster-bundle/18933156288",
       "last_status": "out_of_stock",
       "last_notified": "2026-11-05T01:54:40.726617+00:00",
-      "last_checked": "2026-12-29T03:32:20.822284+00:00",
+      "last_checked": "2026-12-29T19:02:53.795433+00:00",
       "history": [
-        {
-          "at": "2026-11-22T10:12:10.638305+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "No clear signal \u2014 defaulting to OOS"
-        },
         {
           "at": "2026-11-23T03:18:51.938445+00:00",
           "status": "out_of_stock",
@@ -7385,6 +7379,12 @@
         },
         {
           "at": "2026-12-29T03:32:20.822294+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "No clear signal \u2014 defaulting to OOS"
+        },
+        {
+          "at": "2026-12-29T19:02:53.795448+00:00",
           "status": "out_of_stock",
           "price": null,
           "reason": "No clear signal \u2014 defaulting to OOS"
@@ -10447,14 +10447,8 @@
       "url": "https://www.amazon.com/dp/B0CNFSY3Y3",
       "last_status": "out_of_stock",
       "last_notified": "2026-06-22T16:02:20.891961+00:00",
-      "last_checked": "2026-12-29T11:32:58.128979+00:00",
+      "last_checked": "2026-12-29T19:02:55.800029+00:00",
       "history": [
-        {
-          "at": "2026-11-04T16:10:45.776412+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "No clear signal \u2014 defaulting to OOS"
-        },
         {
           "at": "2026-11-05T01:54:35.533582+00:00",
           "status": "out_of_stock",
@@ -11045,6 +11039,12 @@
         },
         {
           "at": "2026-12-29T11:32:58.128990+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "No clear signal \u2014 defaulting to OOS"
+        },
+        {
+          "at": "2026-12-29T19:02:55.800043+00:00",
           "status": "out_of_stock",
           "price": null,
           "reason": "No clear signal \u2014 defaulting to OOS"
@@ -11667,14 +11667,8 @@
       "url": "https://www.amazon.com/dp/B0C8YBXDYQ",
       "last_status": "out_of_stock",
       "last_notified": "2026-12-24T15:39:24.379670+00:00",
-      "last_checked": "2026-12-29T11:33:19.749092+00:00",
+      "last_checked": "2026-12-29T19:03:12.125594+00:00",
       "history": [
-        {
-          "at": "2026-11-12T00:50:57.274220+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "Mixed signals \u2014 defaulting to OOS"
-        },
         {
           "at": "2026-11-12T16:20:45.561881+00:00",
           "status": "out_of_stock",
@@ -12268,6 +12262,12 @@
           "status": "out_of_stock",
           "price": "214.99",
           "reason": "In stock but AP Collective"
+        },
+        {
+          "at": "2026-12-29T19:03:12.125611+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "No clear signal \u2014 defaulting to OOS"
         }
       ],
       "retailer": "amazon"
@@ -13497,14 +13497,8 @@
       "url": "https://www.target.com/p/pok-233-mon-trading-card-game-mega-evolution-chaos-rising-elite-trainer-box/-/A-95267143",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-27T22:55:50.505852+00:00",
+      "last_checked": "2026-12-29T19:02:50.878236+00:00",
       "history": [
-        {
-          "at": "2026-11-05T22:39:01.662804+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "ATC button is disabled"
-        },
         {
           "at": "2026-11-06T02:49:40.546685+00:00",
           "status": "out_of_stock",
@@ -14098,6 +14092,12 @@
           "status": "out_of_stock",
           "price": null,
           "reason": "ATC button is disabled"
+        },
+        {
+          "at": "2026-12-29T19:02:50.878251+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "ATC button is disabled"
         }
       ],
       "retailer": "target"
@@ -14107,14 +14107,8 @@
       "url": "https://www.target.com/p/pok-233-mon-trading-card-game-mega-evolution-chaos-rising-booster-bundle/-/A-95298172",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-28T20:57:57.987465+00:00",
+      "last_checked": "2026-12-29T19:02:52.393164+00:00",
       "history": [
-        {
-          "at": "2026-11-07T19:16:54.640126+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "ATC button is disabled"
-        },
         {
           "at": "2026-11-07T22:48:55.033281+00:00",
           "status": "out_of_stock",
@@ -14708,6 +14702,12 @@
           "status": "out_of_stock",
           "price": null,
           "reason": "ATC button is disabled"
+        },
+        {
+          "at": "2026-12-29T19:02:52.393177+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "ATC button is disabled"
         }
       ],
       "retailer": "target"
@@ -14717,14 +14717,8 @@
       "url": "https://www.amazon.com/dp/B0GR6N18F6",
       "last_status": "out_of_stock",
       "last_notified": "2026-10-08T03:00:33.157605+00:00",
-      "last_checked": "2026-12-29T11:32:59.344959+00:00",
+      "last_checked": "2026-12-29T19:03:11.887756+00:00",
       "history": [
-        {
-          "at": "2026-11-07T14:56:50.727379+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "No clear signal \u2014 defaulting to OOS"
-        },
         {
           "at": "2026-11-07T19:16:32.249365+00:00",
           "status": "out_of_stock",
@@ -15318,6 +15312,12 @@
           "status": "out_of_stock",
           "price": "94.99",
           "reason": "ATC button enabled"
+        },
+        {
+          "at": "2026-12-29T19:03:11.887772+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "No clear signal \u2014 defaulting to OOS"
         }
       ],
       "retailer": "amazon"
@@ -19642,14 +19642,8 @@
       "url": "https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-prismatic-evolutions--mini-tin-styles-may-vary/20018747.html",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:32:58.809147+00:00",
+      "last_checked": "2026-12-29T19:02:50.323546+00:00",
       "history": [
-        {
-          "at": "2026-11-20T14:15:21.758202+00:00",
-          "status": "out_of_stock",
-          "price": "34.99",
-          "reason": "ATC button disabled"
-        },
         {
           "at": "2026-11-21T02:55:08.521357+00:00",
           "status": "out_of_stock",
@@ -20243,6 +20237,12 @@
           "status": "out_of_stock",
           "price": "34.99",
           "reason": "ATC button disabled"
+        },
+        {
+          "at": "2026-12-29T19:02:50.323561+00:00",
+          "status": "out_of_stock",
+          "price": "34.99",
+          "reason": "ATC button disabled"
         }
       ],
       "retailer": "gamestop"
@@ -20252,14 +20252,8 @@
       "url": "https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-prismatic-evolutions-binder-collection/20018509.html",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:32:59.278675+00:00",
+      "last_checked": "2026-12-29T19:02:53.104561+00:00",
       "history": [
-        {
-          "at": "2026-11-23T03:18:49.660289+00:00",
-          "status": "out_of_stock",
-          "price": "79.99",
-          "reason": "ATC button disabled"
-        },
         {
           "at": "2026-11-23T13:15:43.755731+00:00",
           "status": "out_of_stock",
@@ -20850,6 +20844,12 @@
         },
         {
           "at": "2026-12-29T11:32:59.278692+00:00",
+          "status": "out_of_stock",
+          "price": "79.99",
+          "reason": "ATC button disabled"
+        },
+        {
+          "at": "2026-12-29T19:02:53.104583+00:00",
           "status": "out_of_stock",
           "price": "79.99",
           "reason": "ATC button disabled"
@@ -21472,14 +21472,8 @@
       "url": "https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-scarlet-and-violet-surging-sparks-booster-bundle/20015262.html",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:32:57.143137+00:00",
+      "last_checked": "2026-12-29T19:02:50.553874+00:00",
       "history": [
-        {
-          "at": "2026-11-22T02:31:49.886384+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "OOS signal found"
-        },
         {
           "at": "2026-11-22T17:51:09.673062+00:00",
           "status": "out_of_stock",
@@ -22070,6 +22064,12 @@
         },
         {
           "at": "2026-12-29T11:32:57.143144+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "OOS signal found"
+        },
+        {
+          "at": "2026-12-29T19:02:50.553895+00:00",
           "status": "out_of_stock",
           "price": null,
           "reason": "OOS signal found"
@@ -22692,14 +22692,8 @@
       "url": "https://www.amazon.com/dp/B0F85QYZJ6",
       "last_status": "out_of_stock",
       "last_notified": "2026-07-02T14:41:06.819764+00:00",
-      "last_checked": "2026-12-29T11:33:19.513141+00:00",
+      "last_checked": "2026-12-29T19:03:10.858661+00:00",
       "history": [
-        {
-          "at": "2026-11-07T08:17:22.603129+00:00",
-          "status": "out_of_stock",
-          "price": "116.99",
-          "reason": "Currently unavailable"
-        },
         {
           "at": "2026-11-07T19:16:41.230483+00:00",
           "status": "out_of_stock",
@@ -23293,6 +23287,12 @@
           "status": "out_of_stock",
           "price": null,
           "reason": "Mixed signals \u2014 defaulting to OOS"
+        },
+        {
+          "at": "2026-12-29T19:03:10.858676+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "No clear signal \u2014 defaulting to OOS"
         }
       ],
       "retailer": "amazon"
@@ -23302,14 +23302,8 @@
       "url": "https://www.target.com/p/pokemon-trading-card-game-scarlet-38-violet-151-elite-trainer-box/-/A-88897899",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T03:32:26.038240+00:00",
+      "last_checked": "2026-12-29T19:02:54.229352+00:00",
       "history": [
-        {
-          "at": "2026-11-03T21:45:19.744539+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "ATC button is disabled"
-        },
         {
           "at": "2026-11-05T01:54:35.211758+00:00",
           "status": "out_of_stock",
@@ -23903,6 +23897,12 @@
           "status": "out_of_stock",
           "price": null,
           "reason": "ATC button is disabled"
+        },
+        {
+          "at": "2026-12-29T19:02:54.229367+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "ATC button is disabled"
         }
       ],
       "retailer": "target"
@@ -23912,14 +23912,8 @@
       "url": "https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-chaos-rising-elite-trainer-box/20033749.html",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:33:02.506373+00:00",
+      "last_checked": "2026-12-29T19:02:51.965731+00:00",
       "history": [
-        {
-          "at": "2026-11-22T22:51:37.066770+00:00",
-          "status": "out_of_stock",
-          "price": "89.99",
-          "reason": "JSON-LD: in stock"
-        },
         {
           "at": "2026-11-23T03:18:49.917199+00:00",
           "status": "out_of_stock",
@@ -24513,6 +24507,12 @@
           "status": "out_of_stock",
           "price": "99.99",
           "reason": "JSON-LD: in stock"
+        },
+        {
+          "at": "2026-12-29T19:02:51.965749+00:00",
+          "status": "out_of_stock",
+          "price": "99.99",
+          "reason": "JSON-LD: in stock"
         }
       ],
       "retailer": "gamestop"
@@ -24540,14 +24540,8 @@
       "url": "https://www.pokemoncenter.com/product/190-85923/pokemon-tcg-scarlet-and-violet-stellar-crown-pokemon-center-elite-trainer-box",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T03:32:40.578187+00:00",
+      "last_checked": "2026-12-29T19:03:13.179758+00:00",
       "history": [
-        {
-          "at": "2026-11-15T00:17:08.363013+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "No clear signal \u2014 defaulting to OOS"
-        },
         {
           "at": "2026-11-15T06:48:05.459384+00:00",
           "status": "out_of_stock",
@@ -25141,6 +25135,12 @@
           "status": "out_of_stock",
           "price": null,
           "reason": "No clear signal \u2014 defaulting to OOS"
+        },
+        {
+          "at": "2026-12-29T19:03:13.179767+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "No clear signal \u2014 defaulting to OOS"
         }
       ],
       "retailer": "pokemon_center"
@@ -25150,14 +25150,8 @@
       "url": "https://www.pokemoncenter.com/product/188-85717/pokemon-tcg-scarlet-and-violet-temporal-forces-pokemon-center-elite-trainer-box-walking-wake",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-28T20:58:17.935920+00:00",
+      "last_checked": "2026-12-29T19:03:13.332291+00:00",
       "history": [
-        {
-          "at": "2026-11-17T12:21:01.239330+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "No clear signal \u2014 defaulting to OOS"
-        },
         {
           "at": "2026-11-17T21:07:24.360267+00:00",
           "status": "out_of_stock",
@@ -25748,6 +25742,12 @@
         },
         {
           "at": "2026-12-28T20:58:17.935932+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "No clear signal \u2014 defaulting to OOS"
+        },
+        {
+          "at": "2026-12-29T19:03:13.332309+00:00",
           "status": "out_of_stock",
           "price": null,
           "reason": "No clear signal \u2014 defaulting to OOS"
@@ -27590,14 +27590,8 @@
       "url": "https://www.target.com/p/pok-233-mon-trading-card-game-scarlet-38-violet-8212-stellar-crown-booster-display/-/A-92698334",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-28T10:23:30.470901+00:00",
+      "last_checked": "2026-12-29T19:02:51.045855+00:00",
       "history": [
-        {
-          "at": "2026-11-01T22:42:48.903883+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "ATC button is disabled"
-        },
         {
           "at": "2026-11-02T08:28:36.471311+00:00",
           "status": "out_of_stock",
@@ -28188,6 +28182,12 @@
         },
         {
           "at": "2026-12-28T10:23:30.470916+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "ATC button is disabled"
+        },
+        {
+          "at": "2026-12-29T19:02:51.045869+00:00",
           "status": "out_of_stock",
           "price": null,
           "reason": "ATC button is disabled"
@@ -29420,14 +29420,8 @@
       "url": "https://www.target.com/p/pok-233-mon-trading-card-game-scarlet-38-violet-8212-shrouded-fable-elite-trainer-box/-/A-91600215",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:33:00.080110+00:00",
+      "last_checked": "2026-12-29T19:02:52.872813+00:00",
       "history": [
-        {
-          "at": "2026-11-03T16:04:51.062444+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "ATC button is disabled"
-        },
         {
           "at": "2026-11-03T21:45:26.733231+00:00",
           "status": "out_of_stock",
@@ -30021,6 +30015,12 @@
           "status": "out_of_stock",
           "price": null,
           "reason": "ATC button is disabled"
+        },
+        {
+          "at": "2026-12-29T19:02:52.872828+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "ATC button is disabled"
         }
       ],
       "retailer": "target"
@@ -30030,14 +30030,8 @@
       "url": "https://www.target.com/p/pok-233-mon-trading-card-game-scarlet-38-violet-shrouded-fable-booster-bundle/-/A-92436710",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T03:32:24.911997+00:00",
+      "last_checked": "2026-12-29T19:02:51.341781+00:00",
       "history": [
-        {
-          "at": "2026-11-01T22:43:06.511470+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "ATC button is disabled"
-        },
         {
           "at": "2026-11-02T08:28:46.765532+00:00",
           "status": "out_of_stock",
@@ -30628,6 +30622,12 @@
         },
         {
           "at": "2026-12-29T03:32:24.912011+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "ATC button is disabled"
+        },
+        {
+          "at": "2026-12-29T19:02:51.341794+00:00",
           "status": "out_of_stock",
           "price": null,
           "reason": "ATC button is disabled"
@@ -34301,14 +34301,8 @@
       "retailer": "box_lunch",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:32:58.700562+00:00",
+      "last_checked": "2026-12-29T19:02:50.457907+00:00",
       "history": [
-        {
-          "at": "2026-11-24T10:49:07.826782+00:00",
-          "status": "out_of_stock",
-          "price": "45.43",
-          "reason": "JSON-LD: out of stock"
-        },
         {
           "at": "2026-11-24T20:54:18.974847+00:00",
           "status": "out_of_stock",
@@ -34902,6 +34896,12 @@
           "status": "out_of_stock",
           "price": "64.90",
           "reason": "JSON-LD: out of stock"
+        },
+        {
+          "at": "2026-12-29T19:02:50.457924+00:00",
+          "status": "out_of_stock",
+          "price": "64.90",
+          "reason": "JSON-LD: out of stock"
         }
       ]
     },
@@ -34911,14 +34911,8 @@
       "retailer": "pokemon_center",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:33:20.361816+00:00",
+      "last_checked": "2026-12-29T19:03:13.165572+00:00",
       "history": [
-        {
-          "at": "2026-11-17T21:07:24.260405+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "No clear signal \u2014 defaulting to OOS"
-        },
         {
           "at": "2026-11-18T02:52:28.318529+00:00",
           "status": "out_of_stock",
@@ -35509,6 +35503,12 @@
         },
         {
           "at": "2026-12-29T11:33:20.361827+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "No clear signal \u2014 defaulting to OOS"
+        },
+        {
+          "at": "2026-12-29T19:03:13.165588+00:00",
           "status": "out_of_stock",
           "price": null,
           "reason": "No clear signal \u2014 defaulting to OOS"
@@ -36131,14 +36131,8 @@
       "retailer": "box_lunch",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:32:57.525616+00:00",
+      "last_checked": "2026-12-29T19:02:50.172117+00:00",
       "history": [
-        {
-          "at": "2026-11-25T13:52:45.971071+00:00",
-          "status": "out_of_stock",
-          "price": "41.23",
-          "reason": "JSON-LD: out of stock"
-        },
         {
           "at": "2026-11-25T22:52:45.205423+00:00",
           "status": "out_of_stock",
@@ -36732,6 +36726,12 @@
           "status": "out_of_stock",
           "price": "58.90",
           "reason": "JSON-LD: out of stock"
+        },
+        {
+          "at": "2026-12-29T19:02:50.172136+00:00",
+          "status": "out_of_stock",
+          "price": "58.90",
+          "reason": "JSON-LD: out of stock"
         }
       ]
     },
@@ -36741,14 +36741,8 @@
       "retailer": "gamestop",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:32:57.343401+00:00",
+      "last_checked": "2026-12-29T19:02:54.435826+00:00",
       "history": [
-        {
-          "at": "2026-11-21T22:27:38.564288+00:00",
-          "status": "out_of_stock",
-          "price": "99.99",
-          "reason": "ATC button disabled"
-        },
         {
           "at": "2026-11-22T02:31:48.933653+00:00",
           "status": "out_of_stock",
@@ -37342,6 +37336,12 @@
           "status": "out_of_stock",
           "price": "99.99",
           "reason": "ATC button disabled"
+        },
+        {
+          "at": "2026-12-29T19:02:54.435847+00:00",
+          "status": "out_of_stock",
+          "price": "99.99",
+          "reason": "ATC button disabled"
         }
       ]
     },
@@ -37351,14 +37351,8 @@
       "retailer": "hottopic",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:33:02.336171+00:00",
+      "last_checked": "2026-12-29T19:02:53.685677+00:00",
       "history": [
-        {
-          "at": "2026-11-22T10:12:09.494495+00:00",
-          "status": "out_of_stock",
-          "price": "59.90",
-          "reason": "JSON-LD: out of stock"
-        },
         {
           "at": "2026-11-22T17:50:55.803337+00:00",
           "status": "out_of_stock",
@@ -37952,6 +37946,12 @@
           "status": "out_of_stock",
           "price": "59.90",
           "reason": "JSON-LD: out of stock"
+        },
+        {
+          "at": "2026-12-29T19:02:53.685697+00:00",
+          "status": "out_of_stock",
+          "price": "59.90",
+          "reason": "JSON-LD: out of stock"
         }
       ]
     },
@@ -37961,14 +37961,8 @@
       "retailer": "hottopic",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:32:59.967176+00:00",
+      "last_checked": "2026-12-29T19:02:55.552888+00:00",
       "history": [
-        {
-          "at": "2026-11-23T03:18:53.661491+00:00",
-          "status": "out_of_stock",
-          "price": "89.90",
-          "reason": "JSON-LD: out of stock"
-        },
         {
           "at": "2026-11-23T13:15:24.673334+00:00",
           "status": "out_of_stock",
@@ -38562,6 +38556,12 @@
           "status": "out_of_stock",
           "price": "89.90",
           "reason": "JSON-LD: out of stock"
+        },
+        {
+          "at": "2026-12-29T19:02:55.552910+00:00",
+          "status": "out_of_stock",
+          "price": "89.90",
+          "reason": "JSON-LD: out of stock"
         }
       ]
     },
@@ -38571,14 +38571,8 @@
       "retailer": "hottopic",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:33:02.167493+00:00",
+      "last_checked": "2026-12-29T19:02:54.066240+00:00",
       "history": [
-        {
-          "at": "2026-11-23T13:15:24.512109+00:00",
-          "status": "out_of_stock",
-          "price": "82.90",
-          "reason": "JSON-LD: out of stock"
-        },
         {
           "at": "2026-11-24T00:59:40.461306+00:00",
           "status": "out_of_stock",
@@ -39172,6 +39166,12 @@
           "status": "out_of_stock",
           "price": "82.90",
           "reason": "JSON-LD: out of stock"
+        },
+        {
+          "at": "2026-12-29T19:02:54.066260+00:00",
+          "status": "out_of_stock",
+          "price": "82.90",
+          "reason": "JSON-LD: out of stock"
         }
       ]
     },
@@ -39181,14 +39181,8 @@
       "retailer": "premium_bandai",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:33:18.743700+00:00",
+      "last_checked": "2026-12-29T19:02:55.218437+00:00",
       "history": [
-        {
-          "at": "2026-11-24T20:54:15.576347+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "No clear signal \u2014 defaulting to OOS"
-        },
         {
           "at": "2026-11-25T03:55:13.416340+00:00",
           "status": "out_of_stock",
@@ -39782,6 +39776,12 @@
           "status": "out_of_stock",
           "price": null,
           "reason": "No clear signal \u2014 defaulting to OOS"
+        },
+        {
+          "at": "2026-12-29T19:02:55.218452+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "No clear signal \u2014 defaulting to OOS"
         }
       ]
     },
@@ -39791,14 +39791,8 @@
       "retailer": "premium_bandai",
       "last_status": "out_of_stock",
       "last_notified": null,
-      "last_checked": "2026-12-29T11:33:00.987402+00:00",
+      "last_checked": "2026-12-29T19:02:54.811809+00:00",
       "history": [
-        {
-          "at": "2026-11-24T10:49:11.556844+00:00",
-          "status": "out_of_stock",
-          "price": null,
-          "reason": "No clear signal \u2014 defaulting to OOS"
-        },
         {
           "at": "2026-11-24T20:54:21.004657+00:00",
           "status": "out_of_stock",
@@ -40392,12 +40386,18 @@
           "status": "out_of_stock",
           "price": null,
           "reason": "No clear signal \u2014 defaulting to OOS"
+        },
+        {
+          "at": "2026-12-29T19:02:54.811825+00:00",
+          "status": "out_of_stock",
+          "price": null,
+          "reason": "No clear signal \u2014 defaulting to OOS"
         }
       ]
     }
   },
   "stats": {
-    "total_checks": 102213,
+    "total_checks": 102251,
     "notifications_sent": 293
   }
 }
